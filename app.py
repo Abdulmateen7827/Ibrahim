@@ -38,7 +38,7 @@ lstm_model, xgboost_model, scaler_x, scaler_y, features = load_artifacts()
 @st.cache_data
 def load_data():
     """Loads and prepares the historical data."""
-    df = pd.read_csv('/Users/abdulmateen/tensorflow-test/mlproject/segmentation/Lassa_Fever_Model_Ready_By_LGA.csv', parse_dates=['Date'])
+    df = pd.read_csv('Lassa_Fever_Model_Ready_By_LGA.csv', parse_dates=['Date'])
     df = df.sort_values('Date').reset_index(drop=True)
     return df
 
